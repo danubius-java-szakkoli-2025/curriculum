@@ -1,0 +1,40 @@
+# Operációs rendszer
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+build/
+
+# Logs
+*.log
+
+# Node / npm
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac / Linux / Windows által generált fájlok
+*.swp
+*~
+
+# Környezeti fájlok
+.env
