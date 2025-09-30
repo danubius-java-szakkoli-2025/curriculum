@@ -20,7 +20,7 @@ Szükség lesz ezen felül GitHub regisztrációra
 
 ### Maven
 - Maven általában az IntelliJ-ben be van építve, de telepítsd külön is:  
-  👉 [Apache Maven Download](https://maven.apache.org/download.cgi)
+  👉 [Apache Maven Download](https://maven.apache.org/download.cgi)   
   👉 [How to install maven 3.8.6 in windows 10 / 11 | Maven Environment Variable Path Setup with Java](https://www.youtube.com/watch?v=3EfvEZ_wThc)
 
 ### Git
@@ -30,8 +30,8 @@ Szükség lesz ezen felül GitHub regisztrációra
   👉 [Git Tutorial for Beginners](https://www.youtube.com/watch?v=USjZcfj8yxE)
 
 ### GitHub regisztráció
-- Készíts fiókot:
- 👉 [GitHub Sign Up](https://github.com/)
+- Készíts fiókot:   
+ 👉 [GitHub Sign Up](https://github.com/)   
  👉 [How To Generate A Personal Access Token In GitHub And Use It To Push Using Git](https://www.youtube.com/watch?v=iLrywUfs7yU)
 - Hozz létre egy új **public repository-t** `java-console-app` néven.
 
