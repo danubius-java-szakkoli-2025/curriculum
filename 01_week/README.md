@@ -2,7 +2,7 @@
 
 ## Cél
 Az első alkalomra legyen mindenkinél telepítve a szükséges eszközkészlet, és legyen egy működőképes Java console alkalmazás.  
-Átekintjük Java nyelv alap szintaxisát (változók, ciklusok, metódusok, osztályok, OOP alapok).  
+Áttekintjük Java nyelv alap szintaxisát (változók, ciklusok, metódusok, osztályok, OOP alapok).  
 Szükség lesz ezen felül GitHub regisztrációra
 
 ---
@@ -19,7 +19,7 @@ Szükség lesz ezen felül GitHub regisztrációra
   👉 [IntelliJ letöltés](https://www.jetbrains.com/idea/download/)
 
 ### Maven
-- Maven általában az IntelliJ-ben be van építve, de telepítheted külön is:  
+- Maven általában az IntelliJ-ben be van építve, de telepítsd külön is:  
   👉 [Apache Maven Download](https://maven.apache.org/download.cgi)
   👉 [How to install maven 3.8.6 in windows 10 / 11 | Maven Environment Variable Path Setup with Java](https://www.youtube.com/watch?v=3EfvEZ_wThc)
 
