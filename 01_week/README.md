@@ -1,8 +1,13 @@
 # Java Spring Boot képzés – 1. alkalom előkészítő anyag
 
 ## Cél
-Az első alkalomra legyen mindenkinél telepítve: **JDK 21, Maven, Git, IntelliJ IDEA**
-Valamint szükség lesz ezen felül **GitHub regisztrációra**
+Az első alkalomra legyen mindenkinél telepítve: 
+- **JDK 21**
+- **Maven** 
+- **Git**
+- **IntelliJ IDEA**  
+
+Valamint szükség lesz ezen felül **GitHub regisztrációra**    
 Áttekintjük a nyelv alap szintaxisát (változók, elágazások, ciklusok, metódusok, osztályok, OOP alapok).  
 
 ---
